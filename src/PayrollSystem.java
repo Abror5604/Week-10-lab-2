@@ -21,7 +21,6 @@ public class PayrollSystem {
             double salary = emp.printPaySlip();
             totalPayroll += salary;
 
-            // Build report entry
             report.append("Name: ").append(emp.name)
                     .append("  ID: ").append(emp.id)
                     .append("  Monthly Salary: $").append(salary)

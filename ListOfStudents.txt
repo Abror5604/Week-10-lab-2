@@ -1,0 +1,6 @@
+Ali Karimov 3.85 ComputerScience
+Abror Omonboyev 3.50 Mathematics
+Navkarbek Xolmuminov 3.90 Physics
+Shukrullo Turdaliyev 3.20 Biology
+Sulaymonov Shaxriyor 3.75 Engineering
+[Fri Apr 03 10:00:43 GMT+05:00 2026] Application started
